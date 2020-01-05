@@ -1,2 +1,3 @@
 - [个人基础技能清单](https://github.com/liamnb/Share/wiki/BasicSkill)
 - [文档撰写](https://github.com/liamnb/Share/wiki/Doc)
+- [写作方法](https://github.com/liamnb/Share/wiki/write)
