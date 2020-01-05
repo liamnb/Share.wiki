@@ -18,3 +18,6 @@
 - [聪明人的写作原则](https://mp.weixin.qq.com/s?src=3&timestamp=1578208586&ver=1&signature=4bIKouMp*7CAXBxw2IwCJbwNeH6EBV5Yr*WYLvIbcoN8gTZwtomnn*tPuaOVHFE74tnFsfw7PjostucKLrh8ppN1PQBBcMP0SuitMW5k2H8oMdoyqTawLZd*3oZUsQ7j6vgVRtcwgcQyeNLvYUlRhqil18cSPujzOQc*gTPkcoc=)
 - [文心书话 - 阳志平的网志](https://www.yangzhiping.com/psy/wenxin)
 - [Introduction | MissUUU的心智探奇](https://missuuu.gitbooks.io/missuuu-writer/content/index.html)
+
+## ChangLog
+- 200105 创建文档
